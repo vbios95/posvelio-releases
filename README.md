@@ -1,2 +1,5 @@
-# gestionale-ristorazione-releases
-Installer e aggiornamenti di Gestionale Ristorazione per Windows e Android
+# Posvelio
+
+Installer e aggiornamenti di Posvelio per Windows e Android.
+
+Scarica l’ultima versione dalla [pagina delle release](https://github.com/vbios95/posvelio-releases/releases).
