@@ -1,6 +1,6 @@
 # Posvelio
 
-La [beta 18][release-riferimento] è l’ultima versione pubblicata su GitHub. **Per le versioni successive e lo storico delle novità, vai al [sito di Posvelio][sito].** Puoi leggere le note liberamente. Per scaricare dal sito, accedi con il tuo account [Posvelio Cloud](https://cloud.posvelio.it/?download).
+La [beta 18][release-riferimento] è l’ultima versione pubblicata su GitHub e resta disponibile per aggiornare le installazioni precedenti. Per scaricare le versioni successive e leggere le novità, accedi all’[area clienti][sito] con una licenza attiva.
 
 **Prima di aggiornare**, verifica di avere una licenza attiva e di poter collegare la postazione principale a Internet. Per registrare nuove vendite, la postazione principale deve essere abbinata alla licenza.
 
@@ -18,7 +18,7 @@ Per i camerieri scegli **Posvelio Comande**. I file `beta.yml` e `.blockmap` ser
 
 ## Come aggiornare le postazioni
 
-Leggi le note della release prima di procedere. Per mantenere l’installazione allineata, si consiglia di usare i pacchetti della stessa release su tutte le postazioni.
+Prima di procedere, consulta le [novità nell’area clienti][sito]. Per mantenere l’installazione allineata, si consiglia di usare i pacchetti della stessa release su tutte le postazioni.
 
 Se la versione già installata dispone della funzione di copia dell’archivio, salva una copia aggiornata prima di iniziare. Trovi le indicazioni nella sezione [Copia e ripristino dell’archivio](#copia-e-ripristino-dellarchivio).
 
@@ -64,9 +64,9 @@ Per ripristinarla su una **cassa nuova**, scegli **«Ripristina da una copia»**
 - **Pagamenti e resi**. Se la connessione cade durante la conferma, la cassa cerca il documento sul giornale e segnala se è già stato registrato. Controlla l’esito prima di ripetere l’operazione.
 - **Comande**. Se il conto del tavolo è cambiato mentre il telefono era senza rete, la comanda non viene inviata. Apri la bozza e scegli se inviarla al conto aperto sul tavolo oppure a un conto nuovo.
 
-Consulta le [note della beta 18][release-riferimento] o lo [storico completo sul sito di Posvelio][sito].
+Consulta i [download e le novità nell’area clienti][sito].
 
-[sito]: https://posvelio.it/download/
+[sito]: https://cloud.posvelio.it/?download
 [release-riferimento]: https://github.com/vbios95/posvelio-releases/releases/tag/v0.1.0-beta.18
 [download-windows]: https://github.com/vbios95/posvelio-releases/releases/download/v0.1.0-beta.18/Posvelio-Setup-0.1.0-beta.18.exe
 [download-android]: https://github.com/vbios95/posvelio-releases/releases/download/v0.1.0-beta.18/Posvelio-Android-0.1.0-beta.18.apk
